@@ -138,7 +138,7 @@ public class ResettableScpContext implements SqlConversionProcessContext {
      */
     public ResettableScpContext(DataBinding dataBinding, Map<String, Serializable> globalVariablesTemplate, Set<Flag> flagsTemplate) {
         this.globalVariablesTemplate = globalVariablesTemplate == null ? new HashMap<>() : globalVariablesTemplate;
-        this.globalFlagsTemplate = flagsTemplate = flagsTemplate == null ? new HashSet<>() : flagsTemplate;
+        this.globalFlagsTemplate = flagsTemplate == null ? new HashSet<>() : flagsTemplate;
         this.dataBinding = dataBinding;
         this.reset();
     }
